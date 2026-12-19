@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1055" height="310" font-family="Helvetica" font-size="11">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="45" y="45" width="230" height="190" fill="none" stroke="#ccc"/>
+<text x="160.0" y="37" text-anchor="middle">train fall prevalence = ~0.42 (native)</text>
+<line x1="45" x2="275" y1="235.0" y2="235.0" stroke="#eee"/>
+<text x="40" y="239.0" text-anchor="end">0.00</text>
+<line x1="45" x2="275" y1="187.5" y2="187.5" stroke="#eee"/>
+<text x="40" y="191.5" text-anchor="end">0.25</text>
+<line x1="45" x2="275" y1="140.0" y2="140.0" stroke="#eee"/>
+<text x="40" y="144.0" text-anchor="end">0.50</text>
+<line x1="45" x2="275" y1="92.5" y2="92.5" stroke="#eee"/>
+<text x="40" y="96.5" text-anchor="end">0.75</text>
+<line x1="45" x2="275" y1="45.0" y2="45.0" stroke="#eee"/>
+<text x="40" y="49.0" text-anchor="end">1.00</text>
+<text x="45.0" y="249" text-anchor="middle">0.0</text>
+<text x="102.5" y="249" text-anchor="middle">0.2</text>
+<text x="160.0" y="249" text-anchor="middle">0.4</text>
+<text x="217.49999999999997" y="249" text-anchor="middle">0.6</text>
+<text x="275.0" y="249" text-anchor="middle">0.8</text>
+<polyline fill="none" stroke="#4a6fa5" stroke-width="2" points="45.0,115.2 102.5,116.7 160.0,119.6 217.5,124.7 275.0,159.9"/>
+<circle cx="45.0" cy="115.2" r="2.5" fill="#4a6fa5"/>
+<circle cx="102.5" cy="116.7" r="2.5" fill="#4a6fa5"/>
+<circle cx="160.0" cy="119.6" r="2.5" fill="#4a6fa5"/>
+<circle cx="217.5" cy="124.7" r="2.5" fill="#4a6fa5"/>
+<circle cx="275.0" cy="159.9" r="2.5" fill="#4a6fa5"/>
+<polyline fill="none" stroke="#999999" stroke-width="2" points="45.0,112.2 102.5,113.6 160.0,115.8 217.5,118.0 275.0,126.4"/>
+<circle cx="45.0" cy="112.2" r="2.5" fill="#999999"/>
+<circle cx="102.5" cy="113.6" r="2.5" fill="#999999"/>
+<circle cx="160.0" cy="115.8" r="2.5" fill="#999999"/>
+<circle cx="217.5" cy="118.0" r="2.5" fill="#999999"/>
+<circle cx="275.0" cy="126.4" r="2.5" fill="#999999"/>
+<polyline fill="none" stroke="#c0504d" stroke-width="2" points="45.0,108.9 102.5,111.1 160.0,113.8 217.5,118.7 275.0,131.7"/>
+<circle cx="45.0" cy="108.9" r="2.5" fill="#c0504d"/>
+<circle cx="102.5" cy="111.1" r="2.5" fill="#c0504d"/>
+<circle cx="160.0" cy="113.8" r="2.5" fill="#c0504d"/>
+<circle cx="217.5" cy="118.7" r="2.5" fill="#c0504d"/>
+<circle cx="275.0" cy="131.7" r="2.5" fill="#c0504d"/>
+<rect x="295" y="45" width="230" height="190" fill="none" stroke="#ccc"/>
+<text x="410.0" y="37" text-anchor="middle">train fall prevalence = 0.1</text>
+<line x1="295" x2="525" y1="235.0" y2="235.0" stroke="#eee"/>
+<line x1="295" x2="525" y1="187.5" y2="187.5" stroke="#eee"/>
+<line x1="295" x2="525" y1="140.0" y2="140.0" stroke="#eee"/>
+<line x1="295" x2="525" y1="92.5" y2="92.5" stroke="#eee"/>
+<line x1="295" x2="525" y1="45.0" y2="45.0" stroke="#eee"/>
+<text x="295.0" y="249" text-anchor="middle">0.0</text>
+<text x="352.5" y="249" text-anchor="middle">0.2</text>
+<text x="410.0" y="249" text-anchor="middle">0.4</text>
+<text x="467.5" y="249" text-anchor="middle">0.6</text>
+<text x="525.0" y="249" text-anchor="middle">0.8</text>
+<polyline fill="none" stroke="#4a6fa5" stroke-width="2" points="295.0,162.5 352.5,173.7 410.0,184.4 467.5,192.8 525.0,218.6"/>
+<circle cx="295.0" cy="162.5" r="2.5" fill="#4a6fa5"/>
+<circle cx="352.5" cy="173.7" r="2.5" fill="#4a6fa5"/>
+<circle cx="410.0" cy="184.4" r="2.5" fill="#4a6fa5"/>
+<circle cx="467.5" cy="192.8" r="2.5" fill="#4a6fa5"/>
+<circle cx="525.0" cy="218.6" r="2.5" fill="#4a6fa5"/>
+<polyline fill="none" stroke="#999999" stroke-width="2" points="295.0,112.1 352.5,114.4 410.0,116.7 467.5,120.0 525.0,141.0"/>
+<circle cx="295.0" cy="112.1" r="2.5" fill="#999999"/>
+<circle cx="352.5" cy="114.4" r="2.5" fill="#999999"/>
+<circle cx="410.0" cy="116.7" r="2.5" fill="#999999"/>
+<circle cx="467.5" cy="120.0" r="2.5" fill="#999999"/>
+<circle cx="525.0" cy="141.0" r="2.5" fill="#999999"/>
+<polyline fill="none" stroke="#c0504d" stroke-width="2" points="295.0,132.3 352.5,136.4 410.0,140.9 467.5,146.3 525.0,153.6"/>
+<circle cx="295.0" cy="132.3" r="2.5" fill="#c0504d"/>
+<circle cx="352.5" cy="136.4" r="2.5" fill="#c0504d"/>
+<circle cx="410.0" cy="140.9" r="2.5" fill="#c0504d"/>
+<circle cx="467.5" cy="146.3" r="2.5" fill="#c0504d"/>
+<circle cx="525.0" cy="153.6" r="2.5" fill="#c0504d"/>
+<rect x="545" y="45" width="230" height="190" fill="none" stroke="#ccc"/>
+<text x="660.0" y="37" text-anchor="middle">train fall prevalence = 0.03</text>
+<line x1="545" x2="775" y1="235.0" y2="235.0" stroke="#eee"/>
+<line x1="545" x2="775" y1="187.5" y2="187.5" stroke="#eee"/>
+<line x1="545" x2="775" y1="140.0" y2="140.0" stroke="#eee"/>
+<line x1="545" x2="775" y1="92.5" y2="92.5" stroke="#eee"/>
+<line x1="545" x2="775" y1="45.0" y2="45.0" stroke="#eee"/>
+<text x="545.0" y="249" text-anchor="middle">0.0</text>
+<text x="602.5" y="249" text-anchor="middle">0.2</text>
+<text x="660.0" y="249" text-anchor="middle">0.4</text>
+<text x="717.5" y="249" text-anchor="middle">0.6</text>
+<text x="775.0" y="249" text-anchor="middle">0.8</text>
+<polyline fill="none" stroke="#4a6fa5" stroke-width="2" points="545.0,206.8 602.5,212.3 660.0,219.2 717.5,221.4 775.0,223.6"/>
+<circle cx="545.0" cy="206.8" r="2.5" fill="#4a6fa5"/>
+<circle cx="602.5" cy="212.3" r="2.5" fill="#4a6fa5"/>
+<circle cx="660.0" cy="219.2" r="2.5" fill="#4a6fa5"/>
+<circle cx="717.5" cy="221.4" r="2.5" fill="#4a6fa5"/>
+<circle cx="775.0" cy="223.6" r="2.5" fill="#4a6fa5"/>
+<polyline fill="none" stroke="#999999" stroke-width="2" points="545.0,112.2 602.5,115.1 660.0,117.8 717.5,121.8 775.0,135.2"/>
+<circle cx="545.0" cy="112.2" r="2.5" fill="#999999"/>
+<circle cx="602.5" cy="115.1" r="2.5" fill="#999999"/>
+<circle cx="660.0" cy="117.8" r="2.5" fill="#999999"/>
+<circle cx="717.5" cy="121.8" r="2.5" fill="#999999"/>
+<circle cx="775.0" cy="135.2" r="2.5" fill="#999999"/>
+<polyline fill="none" stroke="#c0504d" stroke-width="2" points="545.0,150.0 602.5,152.7 660.0,154.8 717.5,156.4 775.0,158.5"/>
+<circle cx="545.0" cy="150.0" r="2.5" fill="#c0504d"/>
+<circle cx="602.5" cy="152.7" r="2.5" fill="#c0504d"/>
+<circle cx="660.0" cy="154.8" r="2.5" fill="#c0504d"/>
+<circle cx="717.5" cy="156.4" r="2.5" fill="#c0504d"/>
+<circle cx="775.0" cy="158.5" r="2.5" fill="#c0504d"/>
+<rect x="795" y="45" width="230" height="190" fill="none" stroke="#ccc"/>
+<text x="910.0" y="37" text-anchor="middle">train fall prevalence = 0.01</text>
+<line x1="795" x2="1025" y1="235.0" y2="235.0" stroke="#eee"/>
+<line x1="795" x2="1025" y1="187.5" y2="187.5" stroke="#eee"/>
+<line x1="795" x2="1025" y1="140.0" y2="140.0" stroke="#eee"/>
+<line x1="795" x2="1025" y1="92.5" y2="92.5" stroke="#eee"/>
+<line x1="795" x2="1025" y1="45.0" y2="45.0" stroke="#eee"/>
+<text x="795.0" y="249" text-anchor="middle">0.0</text>
+<text x="852.5" y="249" text-anchor="middle">0.2</text>
+<text x="910.0" y="249" text-anchor="middle">0.4</text>
+<text x="967.5" y="249" text-anchor="middle">0.6</text>
+<text x="1025.0" y="249" text-anchor="middle">0.8</text>
+<polyline fill="none" stroke="#4a6fa5" stroke-width="2" points="795.0,222.3 852.5,222.9 910.0,223.2 967.5,223.7 1025.0,224.3"/>
+<circle cx="795.0" cy="222.3" r="2.5" fill="#4a6fa5"/>
+<circle cx="852.5" cy="222.9" r="2.5" fill="#4a6fa5"/>
+<circle cx="910.0" cy="223.2" r="2.5" fill="#4a6fa5"/>
+<circle cx="967.5" cy="223.7" r="2.5" fill="#4a6fa5"/>
+<circle cx="1025.0" cy="224.3" r="2.5" fill="#4a6fa5"/>
+<polyline fill="none" stroke="#999999" stroke-width="2" points="795.0,112.2 852.5,115.1 910.0,120.0 967.5,126.9 1025.0,151.3"/>
+<circle cx="795.0" cy="112.2" r="2.5" fill="#999999"/>
+<circle cx="852.5" cy="115.1" r="2.5" fill="#999999"/>
+<circle cx="910.0" cy="120.0" r="2.5" fill="#999999"/>
+<circle cx="967.5" cy="126.9" r="2.5" fill="#999999"/>
+<circle cx="1025.0" cy="151.3" r="2.5" fill="#999999"/>
+<polyline fill="none" stroke="#c0504d" stroke-width="2" points="795.0,157.6 852.5,158.1 910.0,159.0 967.5,159.5 1025.0,159.9"/>
+<circle cx="795.0" cy="157.6" r="2.5" fill="#c0504d"/>
+<circle cx="852.5" cy="158.1" r="2.5" fill="#c0504d"/>
+<circle cx="910.0" cy="159.0" r="2.5" fill="#c0504d"/>
+<circle cx="967.5" cy="159.5" r="2.5" fill="#c0504d"/>
+<circle cx="1025.0" cy="159.9" r="2.5" fill="#c0504d"/>
+<text x="527.5" y="267" text-anchor="middle">missing mass rho (share of clients with all fall windows withheld)</text>
+<text x="12" y="140.0" transform="rotate(-90 12 140.0)" text-anchor="middle">fall recall (test, native prevalence)</text>
+<line x1="45" x2="65" y1="290" y2="290" stroke="#4a6fa5" stroke-width="3"/><text x="71" y="294">FedAvg</text>
+<line x1="185" x2="205" y1="290" y2="290" stroke="#999999" stroke-width="3"/><text x="211" y="294">LocalReweight</text>
+<line x1="325" x2="345" y1="290" y2="290" stroke="#c0504d" stroke-width="3"/><text x="351" y="294">SC-FedAvg</text>
+</svg>
